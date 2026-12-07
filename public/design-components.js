@@ -1,9 +1,9 @@
 /*
- * Cybertron Component Library
- * Reusable JS widgets for Cybertron network UIs.
+ * Component Library
+ * Reusable JS widgets for web UIs.
  *
  * Usage:
- *   <script src="cybertron-components.js"></script>
+ *   <script src="design-components.js"></script>
  *
  * Components:
  *   CbTabs       — Tab navigation with content switching
